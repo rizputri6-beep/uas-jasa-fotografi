@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LensCraft Studio - Jasa Fotografi Profesional</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">LensCraft<span>Studio</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Beranda & Paket</a></li>
+        <li><a href="booking.html">Pesan Jadwal</a></li>
+        <li><a href="riwayat.html">Riwayat Pesanan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Abadikan Setiap Momen Berharga Anda</h1>
+        <p>Layanan fotografi untuk Wedding, Pre-wedding, Wisuda, dan Produk Bisnis & estetik.</p>
+        <a href="booking.html" class="btn-primary">Booking Jadwal Sekarang</a>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">Pilih Paket & Layanan Fotografi</h2>
+      
+      <!-- Fitur 1: Filter Kategori menggunakan jQuery -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-kategori="all">Semua Paket</button>
+        <button class="filter-btn" data-kategori="Wedding">Wedding</button>
+        <button class="filter-btn" data-kategori="Prewedding">Pre-Wedding</button>
+        <button class="filter-btn" data-kategori="Wisuda">Wisuda</button>
+        <button class="filter-btn" data-kategori="Produk">Produk</button>
+      </div>
+
+      <!-- Katalog dirender dari JavaScript Object & Looping -->
+      <div id="katalog-paket" class="grid-paket"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 LensCraft Studio - Siti Rizkiyani Putri (241091700167) | UAS Pemrograman Web 1</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

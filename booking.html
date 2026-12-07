@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Jadwal - LensCraft Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">LensCraft<span>Studio</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda & Paket</a></li>
+        <li><a href="booking.html" class="active">Pesan Jadwal</a></li>
+        <li><a href="riwayat.html">Riwayat Pesanan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Formulir Pemesanan Jasa Fotografi</h2>
+    <div class="booking-wrapper">
+      <form id="form-booking" class="card-form" novalidate>
+        <div class="form-group">
+          <label for="nama">Nama Lengkap Pelanggan *</label>
+          <input type="text" id="nama" placeholder="Masukkan nama lengkap Anda">
+          <small class="error-msg" id="err-nama"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="whatsapp">Nomor WhatsApp *</label>
+          <input type="tel" id="whatsapp" placeholder="Contoh: 081234567890">
+          <small class="error-msg" id="err-wa"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="paket">Pilih Paket Fotografi *</label>
+          <select id="paket">
+            <option value="">-- Pilih Paket Layanan --</option>
+          </select>
+          <small class="error-msg" id="err-paket"></small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tanggal">Tanggal Pemotretan *</label>
+            <input type="date" id="tanggal">
+            <small class="error-msg" id="err-tanggal"></small>
+          </div>
+          <div class="form-group">
+            <label for="jam">Jam Mulai *</label>
+            <input type="time" id="jam">
+            <small class="error-msg" id="err-jam"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="lokasi">Lokasi Pemotretan *</label>
+          <input type="text" id="lokasi" placeholder="Contoh: Studio / aula unpam serang">
+          <small class="error-msg" id="err-lokasi"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="tambahan-jam">Tambahan Durasi (Rp 250.000 / jam)</label>
+          <input type="number" id="tambahan-jam" min="0" max="10" value="0">
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="cetak-album">
+          <label for="cetak-album">Tambah Cetak Album Eksklusif (+ Rp 350.000)</label>
+        </div>
+
+        <!-- Fitur Estimasi Biaya Otomatis -->
+        <div class="estimasi-box">
+          <span>Total Estimasi Biaya:</span>
+          <strong id="total-harga">Rp 0</strong>
+        </div>
+
+        <button type="submit" class="btn-primary btn-block">Konfirmasi & Simpan Pesanan</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 LensCraft Studio - Siti Rizkiyani Putri (241091700167) | UAS Pemrograman Web 1</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
